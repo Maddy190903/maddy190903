@@ -9,7 +9,6 @@
 ## 🛠️ Skills & Tools
 - **Languages:** Java, SQL
 - **IoT Platforms:** Arduino, Wokwi, ThingSpeak
-- **Tools:** Git, GitHub, VS Code
 
 ---
 
